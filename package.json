@@ -23,6 +23,7 @@
   "homepage": "https://github.com/ashcherbyna1/playwright-tests#readme",
   "devDependencies": {
     "@playwright/test": "^1.65.0",
+    "dotenv": "^18.0.10",
     "prettier": "^3.10.1"
   }
 }
